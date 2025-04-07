@@ -43,15 +43,15 @@ call plug#end()
 
 ### 手动安装
 
-在 Vim 8+ 之后就原生带有插件管理功能，所以即使没有 vim-plug 等也没关系，在 %VIMRUNTIME%\pack\plugins\start 目录下使用 git clone [zai.vim](https://github.com/zighouse/zai.vim) 就好了。
+在 Vim 8+ 之后就原生带有插件管理功能，所以即使没有 vim-plug 等也没关系，在 %USERPROFILE%\vimfiles\pack\plugins\start 目录下使用 git clone [zai.vim](https://github.com/zighouse/zai.vim.git) 就好了。
 
-打开 GVim 窗口后可以使用 `:ter` 命令打开一个内嵌在 GVim 中的 dos 终端命令窗口。在 GVim 的内嵌 dos 终端命令窗口内执行如下命令：
+在 dos 终端命令窗口内执行如下命令：
 
 ```dos
-cd /d %VIMRUNTIME%
-md pack\plugins\start
-cd pack\plugins\start
+md %USERPROFILE%\vimfiles\pack\plugins\start
+cd %USERPROFILE%\vimfiles\pack\plugins\start
 git clone -n --depth=1 https://github.com/zighouse/zai.vim.git
+git checkout
 ```
 
 上面当 git clone 成功之后，就把 Zai.Vim 插件的最新版本下载并安装到了 Vim。可以使用 `exit` 命令结束内嵌的 Dos 终端命令窗口了。
