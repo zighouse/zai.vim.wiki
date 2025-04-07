@@ -22,7 +22,7 @@ pip3 install openai chardet appdirs
 
 ### 安装 git
 
-Zai.Vim 并不需要 git 来完成功能，但是安装 Zai.Vim 需要用到 git，下载[Git for Win](https://git-scm.com/downloads/win)并安装。
+Zai.Vim 并不需要 git 来完成功能，但是安装 Zai.Vim 需要用到 git，下载[Git for Win](https://git-scm.com/downloads/win)并安装。如果没有安装 git 并且不想或者不能安装，也可以通过[下载 zip 包](https://github.com/zighouse/zai.vim/archive/refs/heads/main.zip) 来安装。
 
 ## 安装 zai.vim
 
@@ -63,6 +63,9 @@ git clone -n --depth=1 https://github.com/zighouse/zai.vim.git
 ```
 
 如果在 \_vimrc 中设置了 helplang=cn（手动设置也一样），上述命令即可打开中文帮助手册。
+
+* 如果没有写 %VIMRUNTIME%\pack\plugins\start 目录的权限，也可以放到 C:\Users\YourProfile\vimfiles\pack\plugins\start 下。
+* 如果没有安装 git，也可以通过下载 zip 包解开放到这个目录下就行了。
 
 ## 配置 Zai.Vim
 
