@@ -64,8 +64,7 @@ git checkout
 
 如果在 \_vimrc 中设置了 helplang=cn（手动设置也一样），上述命令即可打开中文帮助手册。
 
-* 如果没有写 %VIMRUNTIME%\pack\plugins\start 目录的权限，也可以放到 C:\Users\YourProfile\vimfiles\pack\plugins\start 下。
-* 如果没有安装 git，也可以通过下载 zip 包解开放到这个目录下就行了。
+如果没有安装 git，也可以通过下载 zip 包解开放到这个目录下就行了。
 
 ## 配置 Zai.Vim
 
